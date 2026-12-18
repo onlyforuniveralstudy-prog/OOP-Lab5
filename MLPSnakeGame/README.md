@@ -28,7 +28,6 @@ A vibrant, multi-stage **Snake Game** built with **Java (Swing, Graphics2D & Jav
 <img width="2600" height="1650" alt="Capture d’écran 2026-12-18 225812" src="https://github.com/user-attachments/assets/d281036e-f3b4-47d0-852b-c0eeca773785" />
 
 
-<!-- اسحبي صوركِ وفيديو الـ mp4 وأفلتيها هنا مباشرة -->
 
 ## How to Run :
 1. Make sure you have **Java (JDK)** installed.
