@@ -8,8 +8,7 @@ An interactive, themed desktop **Calculator** inspired by *My Little Pony (Twili
 - **Smart Error Alerts:** Automatically detects invalid inputs or mathematical errors (such as division by zero) and alerts you with clear feedback.
 - **Core Arithmetic Operations:** Smooth, reliable interface supporting everyday calculations with a clean and easy-to-read display.
 
-## Screenshots :
-<!-- اسحبي صور الآلة الحاسبة وأفلتيها هنا مباشرة -->
+## Screenshots  
 
 ## How to Run :
 <img width="2386" height="1568" alt="Capture d’écran 2026-12-18 232208" src="https://github.com/user-attachments/assets/645910ac-1ad6-4f21-b5d6-106a280e993b" />
